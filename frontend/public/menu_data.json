@@ -1,92 +1,65 @@
 [
   {
-    "name": "Brunch",
+    "name": "Taste of California",
     "location": "Theme of the Day",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=1254",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=1233",
     "nutrition": {
       "calories": 0,
       "protein": 0.0
     }
   },
   {
-    "name": "Buttermilk Pancakes",
+    "name": "Fresno Chili Shrimp",
     "location": "The Front Burner",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=7300",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=9681",
     "nutrition": {
-      "calories": 342,
-      "protein": 7.94
+      "calories": 163,
+      "protein": 11.48
     }
   },
   {
-    "name": "Maple Flavored Syrup",
+    "name": "Brown Rice",
     "location": "The Front Burner",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=7110",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=901",
     "nutrition": {
-      "calories": 78,
-      "protein": 0.0
+      "calories": 162,
+      "protein": 3.34
     }
   },
   {
-    "name": "Scrambled Eggs",
+    "name": "Fresno Chili Beyond Beef",
+    "location": "The Front Burner",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=9687",
+    "nutrition": {
+      "calories": 191,
+      "protein": 14.42
+    }
+  },
+  {
+    "name": "Fried Baja Fish Taco",
     "location": "The Kitchen",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=6542",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=6921",
     "nutrition": {
-      "calories": 157,
-      "protein": 11.58
+      "calories": 106,
+      "protein": 2.5
     }
   },
   {
-    "name": "Fried Eggs",
+    "name": "Santa Cruz Spicy Lentil & Avocado Crema Tacos",
     "location": "The Kitchen",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=6121",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=2638",
     "nutrition": {
-      "calories": 95,
-      "protein": 6.78
+      "calories": 271,
+      "protein": 9.51
     }
   },
   {
-    "name": "Scrambled Egg Whites",
-    "location": "The Kitchen",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=9742",
-    "nutrition": {
-      "calories": 65,
-      "protein": 9.24
-    }
-  },
-  {
-    "name": "Pork Sausage",
-    "location": "The Kitchen",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=2031",
-    "nutrition": {
-      "calories": 289,
-      "protein": 7.84
-    }
-  },
-  {
-    "name": "Buttery Hash Browns",
-    "location": "The Kitchen",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=6120",
-    "nutrition": {
-      "calories": 84,
-      "protein": 1.62
-    }
-  },
-  {
-    "name": "Tomatillo Salsa",
-    "location": "The Kitchen",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=123",
-    "nutrition": {
-      "calories": 21,
-      "protein": 0.08
-    }
-  },
-  {
-    "name": "Pepperoni Pizza",
+    "name": "Chicken Ranch Pizza",
     "location": "The Pizzeria",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=3801",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=3804",
     "nutrition": {
-      "calories": 315,
-      "protein": 9.46
+      "calories": 369,
+      "protein": 11.04
     }
   },
   {
@@ -99,12 +72,12 @@
     }
   },
   {
-    "name": "Garlic Chicken Pizza",
+    "name": "Pepperoni Deluxe Pizza",
     "location": "The Pizzeria",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=1882",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=997",
     "nutrition": {
-      "calories": 299,
-      "protein": 11.05
+      "calories": 319,
+      "protein": 9.71
     }
   },
   {
@@ -135,21 +108,21 @@
     }
   },
   {
-    "name": "Brunch Burger",
+    "name": "SoCal Burger",
     "location": "The Grill",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=1933",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=2606",
     "nutrition": {
-      "calories": 628,
-      "protein": 44.5
+      "calories": 646,
+      "protein": 39.13
     }
   },
   {
-    "name": "D.F.C.",
+    "name": "Col. Karapet's Yardbird Cruncher",
     "location": "The Grill",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=1798",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=2595",
     "nutrition": {
-      "calories": 572,
-      "protein": 20.73
+      "calories": 634,
+      "protein": 23.0
     }
   },
   {
@@ -162,75 +135,57 @@
     }
   },
   {
-    "name": "Sweet Potato Fries",
+    "name": "French Fries",
     "location": "The Grill",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=6931",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=744",
     "nutrition": {
-      "calories": 241,
-      "protein": 2.66
+      "calories": 163,
+      "protein": 2.7
     }
   },
   {
-    "name": "Garlic Marinated Chicken Thigh",
+    "name": "Lemon Garlic Chicken Thighs",
     "location": "Harvest Kitchen",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=6907",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=2692",
     "nutrition": {
-      "calories": 115,
-      "protein": 15.57
+      "calories": 184,
+      "protein": 22.66
     }
   },
   {
-    "name": "Cilantro Rice",
+    "name": "Rice Pilaf",
     "location": "Harvest Kitchen",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=7327",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=7328",
     "nutrition": {
-      "calories": 124,
-      "protein": 2.1
+      "calories": 351,
+      "protein": 6.84
     }
   },
   {
-    "name": "Potato Dumpling Soup",
+    "name": "Corn & Lima Bean Succotash",
     "location": "Harvest Kitchen",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=10040",
-    "nutrition": {
-      "calories": 149,
-      "protein": 3.11
-    }
-  },
-  {
-    "name": "Rustic Sausage Potato Kale Soup",
-    "location": "Harvest Kitchen",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=10041",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=6855",
     "nutrition": {
       "calories": 63,
-      "protein": 3.22
+      "protein": 2.21
     }
   },
   {
-    "name": "De la Olla Beans",
+    "name": "Broccoli Cheddar Soup",
     "location": "Harvest Kitchen",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=7435",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=116",
     "nutrition": {
-      "calories": 130,
-      "protein": 10.31
+      "calories": 385,
+      "protein": 8.5
     }
   },
   {
-    "name": "Grilled Tri-color Carrots w/ Peruvian Salsa Verde",
-    "location": "Seasonal Sides",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=2706",
+    "name": "Chicken Tortilla Soup",
+    "location": "Harvest Kitchen",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=1976",
     "nutrition": {
-      "calories": 93,
-      "protein": 0.92
-    }
-  },
-  {
-    "name": "Roasted Broccoli w/ Garlic",
-    "location": "Seasonal Sides",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=7335",
-    "nutrition": {
-      "calories": 80,
-      "protein": 2.65
+      "calories": 179,
+      "protein": 9.51
     }
   },
   {
@@ -240,6 +195,24 @@
     "nutrition": {
       "calories": 35,
       "protein": 2.07
+    }
+  },
+  {
+    "name": "Roasted Cauliflower",
+    "location": "Seasonal Sides",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=7336",
+    "nutrition": {
+      "calories": 52,
+      "protein": 1.82
+    }
+  },
+  {
+    "name": "Garlicky Green Beans",
+    "location": "Seasonal Sides",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=6904",
+    "nutrition": {
+      "calories": 29,
+      "protein": 1.4
     }
   },
   {
@@ -306,57 +279,57 @@
     }
   },
   {
-    "name": "Chocolate Ganache Cake",
+    "name": "White Cupcake",
     "location": "The Sweet Stop",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=5432",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=281",
     "nutrition": {
-      "calories": 419,
-      "protein": 5.0
+      "calories": 336,
+      "protein": 2.99
     }
   },
   {
-    "name": "Snickerdoodle Cookies",
+    "name": "White Chocolate Chip Cookie w/ Cranberries",
     "location": "The Sweet Stop",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=309",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=4839",
     "nutrition": {
-      "calories": 141,
-      "protein": 0.87
+      "calories": 162,
+      "protein": 1.82
     }
   },
   {
-    "name": "Chocolate Silk Pie",
+    "name": "Dutch Apple Pie",
     "location": "The Sweet Stop",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=242",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=228",
     "nutrition": {
-      "calories": 224,
-      "protein": 2.96
+      "calories": 324,
+      "protein": 3.23
     }
   },
   {
-    "name": "Red Velvet Brownie",
+    "name": "Cranberry Crunch Bar",
     "location": "The Sweet Stop",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=297",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=3958",
     "nutrition": {
-      "calories": 239,
-      "protein": 6.55
+      "calories": 212,
+      "protein": 2.67
     }
   },
   {
-    "name": "Mixed Berry Crisp",
+    "name": "Oreo Mousse",
     "location": "The Sweet Stop",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=288",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=4925",
     "nutrition": {
-      "calories": 147,
-      "protein": 1.4
+      "calories": 424,
+      "protein": 2.54
     }
   },
   {
-    "name": "Maple Walnut Blondies",
+    "name": "Blueberry Cobbler",
     "location": "The Sweet Stop",
-    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=5802",
+    "url": "https://menu.dining.ucla.edu/menu-item/?recipe=9958",
     "nutrition": {
-      "calories": 292,
-      "protein": 4.12
+      "calories": 379,
+      "protein": 5.78
     }
   },
   {
